@@ -1,0 +1,21 @@
+# Gradle files
+.gradle
+build/
+
+# IDE files
+.idea
+*.iml
+*.ipr
+*.iws
+.vscode
+.project
+.classpath
+.settings
+
+# Minecraft/Fabric files
+run/
+.fabric/
+
+# Others
+*.swp
+*.log
